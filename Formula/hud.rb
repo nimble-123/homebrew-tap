@@ -1,8 +1,8 @@
 class Hud < Formula
   desc "Heads-up display for your developer machine in the terminal"
   homepage "https://github.com/nimble-123/macos-hud"
-  url "https://github.com/nimble-123/macos-hud/releases/download/v0.14.0/hud-0.14.0-aarch64-apple-darwin.tar.gz"
-  sha256 "8efbe5e0e2ef35a68658a29966e1d5c09a59a5ddf7bcdb0d527fb1689ef7a1d8"
+  url "https://github.com/nimble-123/macos-hud/releases/download/v0.15.0/hud-0.15.0-aarch64-apple-darwin.tar.gz"
+  sha256 "e627a831fb109362d62b70be2fad90e4749c19c4363da60f70bddb440e5dc043"
   license :cannot_represent
 
   depends_on arch: :arm64
